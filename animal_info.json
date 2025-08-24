@@ -1,0 +1,42 @@
+{
+  "Serpiente": {
+    "legend": "La serpiente representa transformación, adaptación y un instinto natural para renovarse frente a la adversidad. Quienes se identifican con este animal suelen ser personas que saben dejar atrás lo que no les sirve, adaptarse con inteligencia a los cambios y renacer más fuertes. La serpiente invita a reconocer el poder de la paciencia y el cálculo estratégico en la vida.",
+    "traits": [
+      "Transformación",
+      "Adaptación",
+      "Renovación"
+    ]
+  },
+  "Doberman": {
+    "legend": "El doberman simboliza lealtad, disciplina y un enfoque inquebrantable hacia los objetivos. Quienes se identifican con este animal suelen ser protectores de los suyos, con un fuerte sentido de justicia y con la valentía de enfrentar cualquier reto. El doberman inspira a vivir con convicción, determinación y fidelidad a los principios propios.",
+    "traits": [
+      "Lealtad",
+      "Disciplina",
+      "Valentía"
+    ]
+  },
+  "Ciempiés": {
+    "legend": "El ciempiés refleja resistencia, persistencia y la capacidad de avanzar incluso en los terrenos más difíciles. Las personas que conectan con este animal son resilientes, no se dejan frenar por los obstáculos y tienen una gran fuerza interior para continuar avanzando paso a paso. El ciempiés recuerda que incluso los pequeños pasos constantes llevan lejos.",
+    "traits": [
+      "Resistencia",
+      "Persistencia",
+      "Fuerza interior"
+    ]
+  },
+  "Oso": {
+    "legend": "El oso representa poder, introspección y una conexión profunda con la fortaleza interior. Quienes se ven reflejados en este animal valoran la calma, la estrategia y la paciencia antes de actuar. El oso enseña a confiar en uno mismo, a defender lo propio con fuerza y a respetar los ciclos de descanso y renovación.",
+    "traits": [
+      "Poder",
+      "Introspección",
+      "Paciencia"
+    ]
+  },
+  "Tigre": {
+    "legend": "El tigre simboliza coraje, determinación y una energía vital desbordante. Aquellos que se identifican con este animal poseen un espíritu fuerte, una ambición clara y la capacidad de imponerse ante las dificultades. El tigre inspira a enfrentar la vida con fiereza, confianza y pasión.",
+    "traits": [
+      "Coraje",
+      "Determinación",
+      "Pasión"
+    ]
+  }
+}
